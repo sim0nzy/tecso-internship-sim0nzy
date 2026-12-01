@@ -10,10 +10,6 @@ on:
 
   pull_request:
     branches: [main]
-    paths:
-      - 'T01-1-Server-Health-Check/**'
-      - 'T01-2-Nginx-Log-Analysis/**'
-      - '.github/workflows/shell.yml'
 
 jobs:
   shellcheck:
