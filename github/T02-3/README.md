@@ -16,4 +16,3 @@ Automated CI for Bash scripts using GitHub Actions.
 ## Bonus Features
 - Path filtering for linux/ directory.
 - Workflow status badge in the main README.
-
