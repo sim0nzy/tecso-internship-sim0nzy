@@ -10,10 +10,6 @@ on:
 
   pull_request:
     branches: [main]
-    paths:
-      - 'T01-1-Server-Health-Check/**'
-      - 'T01-2-Nginx-Log-Analysis/**'
-      - '.github/workflows/shell.yml'
 
 jobs:
   shellcheck:
@@ -34,7 +30,7 @@ jobs:
       - name: Test health-check exit code
         run: |
           set +e
-          bash T01-1-Server-Health-Check/health-check.sh
+          ./T01-1-Server-Health-Check/health-check.sh
           code=$?
           set -e
           test "$code" -eq 2
