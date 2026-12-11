@@ -8,14 +8,14 @@ import (
 
 func main() {
 	if len(os.Args) < 2 {
-		fmt.Println("usage: temp <celsius>")
+		fmt.Fprintln(os.Stderr, "usage: temp <celsius>")
 		os.Exit(2)
 	}
 
 	c, err := strconv.ParseFloat(os.Args[1], 64)
 
 	if err != nil {
-		fmt.Printf("%q is not a number\n", os.Args[1])
+		fmt.Fprintf(os.Stderr, "%q is not a number\n", os.Args[1])
 		os.Exit(1)
 	}
 
