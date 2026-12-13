@@ -25,13 +25,13 @@ Each exercise is an independent Go module.
 
 Enter the exercise directory and run:
 
-`bash
+```bash
 go run .
 ```
 
 For the temperature converter:
 
-`bash
+```bash
 cd 04-Temperature-Converter
 go run . 36.6
 ```
@@ -43,38 +43,38 @@ Expected output:
 
 From the Go-Exercises directory:
 
-`bash
+```bash
 cd 05-Cross-Compilation
 ```
 
 ### Linux AMD64
 
-`bash
+```bash
 GOOS=linux GOARCH=amd64 go build -o temp
 ```
 
 ### Windows AMD64
 
-`bash
+```bash
 GOOS=windows GOARCH=amd64 go build -o temp.exe
 ```
 
 ### macOS Apple Silicon
 
-`bash
+```bash
 GOOS=darwin GOARCH=arm64 go build -o temp-mac
 ```
 
 ### Verify Executables
 
-`bash
+```bash
 file temp temp.exe temp-mac
 ls -lh temp temp.exe temp-mac
 ```
 
 ### Run on Linux
 
-`bash
+```bash
 ./temp 36.6
 ```
 
@@ -82,7 +82,7 @@ Windows and macOS binaries were verified using the file command but were not exe
 
 ## Validation
 
-`bash
+```bash
 go fmt ./...
 go vet ./...
 go build ./...
@@ -98,3 +98,14 @@ Run these commands inside each exercise directory.
 - Error handling
 - Formatted output
 - Cross-platform compilation
+
+## Exercise 05 - Build Results
+
+```text
+temp:     ELF 64-bit LSB executable, x86-64, version 1 (SYSV), statically linked, Go BuildID=fGXkkzu76LYziMd5B9DK/rekRkoX3au6l5O5ZRqC4/9-0o0QCLSQLP38_7D4Sb/-iNi35jYTzSr7tDZ3Yi4, BuildID[sha1]=71f5b50ec074923c29d6e78cd1f5a3f8fc24c749, with debug_info, not stripped
+temp.exe: PE32+ executable for MS Windows 6.01 (console), x86-64, 16 sections
+temp-mac: Mach-O 64-bit arm64 executable, flags:<|DYLDLINK|PIE>
+temp: 2441267 bytes
+temp.exe: 2506752 bytes
+temp-mac: 2511026 bytes
+```
