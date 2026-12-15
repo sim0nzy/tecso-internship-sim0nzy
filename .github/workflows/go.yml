@@ -1,0 +1,39 @@
+name: Go CI
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'Go-Exercises/**'
+      - '.github/workflows/go.yml'
+
+  pull_request:
+    branches: [main]
+    paths:
+      - 'Go-Exercises/**'
+      - '.github/workflows/go.yml'
+
+jobs:
+  go-check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: Go-Exercises/01-Introduction/go.mod
+          cache: false
+
+      - name: Check Go exercises
+        run: |
+          for dir in Go-Exercises/0*/; do
+            echo "Checking $dir"
+            (
+              cd "$dir" &&
+              test -z "$(gofmt -l .)" &&
+              go vet ./... &&
+              go test ./... &&
+              go build ./...
+            ) || exit 1
+          done
