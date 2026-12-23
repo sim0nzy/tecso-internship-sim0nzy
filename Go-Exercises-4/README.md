@@ -31,7 +31,7 @@ Go-Exercises-4/
 └── README.md
 ## Requirements
 
-- Go 1.20 or later, subject to each module's go.mod version
+- Go 1.26.8 or later
 - No external dependencies
 
 ## Running the Exercises
@@ -40,7 +40,10 @@ Run the following commands from the repository root.
 
 ### 01 - Bank Account
 
+```bash
 (cd Go-Exercises-4/01-Bank-Account && go run .)
+```
+
 Implements an Account struct with Deposit and Withdraw
 methods. Invalid amounts and insufficient balances
 are handled using errors.
@@ -56,7 +59,10 @@ Error: invalid deposit amount
 Final balance: 1250000
 ### 02 - Fix Receiver Bug
 
+```bash
 (cd Go-Exercises-4/02-Fix-Receiver-Bug && go run .)
+```
+
 Demonstrates why a value receiver modifies a copy
 while a pointer receiver modifies the original value.
 
@@ -68,7 +74,10 @@ After DepositCopy: 1000
 After Deposit: 1500
 ### 03 - Account String
 
+```bash
 (cd Go-Exercises-4/03-Account-String && go run .)
+```
+
 Implements a custom String method and formats
 account balances using thousands separators.
 
@@ -77,7 +86,10 @@ Expected output:
 Sara: 1,250,000 Toman
 ### 04 - Map Pointer
 
+```bash
 (cd Go-Exercises-4/04-Map-Pointer && go run .)
+```
+
 Demonstrates two approaches to updating structs
 stored in maps:
 
@@ -95,7 +107,10 @@ Before: {3 4}
 After: {6 8}
 ### 05 - Audit Embedding
 
+```bash
 (cd Go-Exercises-4/05-Audit-Embedding && go run .)
+```
+
 Embeds an Audit struct inside Account and Task.
 Both structs reuse the Stamp method to record
 creation metadata.
@@ -115,7 +130,10 @@ Created by: Manager
 Created at: <current timestamp>
 ### 06 - Int Stack
 
+```bash
 (cd Go-Exercises-4/06-Int-Stack && go run .)
+```
+
 Implements a LIFO stack with Push, Pop and Len.
 The zero value is usable without a constructor.
 Popping an empty stack returns false without panicking.
@@ -131,7 +149,10 @@ Empty pop: 0 false
 Final length: 0
 ### 07 - Point Methods
 
+```bash
 (cd Go-Exercises-4/07-Point-Methods && go run .)
+```
+
 Demonstrates the difference between returning
 a new Point and modifying an existing Point
 through a pointer receiver.
@@ -159,14 +180,17 @@ After Move: {13 24}
 
 ## Validation
 
-Each exercise is an independent Go module.
+All seven exercises share a single Go module.
 
-Use the following commands inside each exercise:
+Run the following commands from Go-Exercises-4:
 
+```bash
 go fmt ./...
 go vet ./...
 go test ./...
 go build ./...
+staticcheck ./...
+```
 ## Author
 
 Sim0nZy
