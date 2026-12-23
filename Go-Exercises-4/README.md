@@ -72,6 +72,16 @@ Initial balance: 1000
 Inside DepositCopy: 1500
 After DepositCopy: 1000
 After Deposit: 1500
+#### Staticcheck Analysis
+
+Staticcheck was run on a reconstructed buggy version of Exercise 02 without the debug print.
+
+```text
+main.go:12:2: ineffective assignment to field Account.Balance (SA4005)
+```
+
+The value receiver modifies a copy of the account. Using a pointer receiver fixes the issue by modifying the original account.
+
 ### 03 - Account String
 
 ```bash
