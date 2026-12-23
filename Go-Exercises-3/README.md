@@ -176,11 +176,15 @@ The comparison is case-sensitive.
 go run Go-Exercises-3/06-Palindrome/main.go
 ```
 ### Expected Output
-شاهراه : true
-کرک : true
+
+```text
 سلام : false
+کرک : true
+شاهراه : false
 level : true
 go : false
+```
+
 ## Exercise 07 - Fix Slice Bug
 
 Demonstrates unintended modification of an original
