@@ -14,7 +14,7 @@ func main() {
 		"ali:backend",
 		"mina:devops",
 		"broken",
-		"mina:frontend",
+		"nima:frontend",
 	}
 
 	teams := map[string][]string{}

@@ -52,7 +52,9 @@ Collects grades above the average into a new slice.
 
 ### Run
 
+`bash
 go run Go-Exercises-3/01-Grade-Statistics/main.go
+```
 ### Expected Output
 
 Average: 14.71
@@ -70,7 +72,9 @@ a full slice expression.
 
 ### Run
 
+`bash
 go run Go-Exercises-3/02-Predict-Output/main.go
+```
 ### Expected Output
 
 part: [2 3] len 2 cap 4
@@ -100,7 +104,9 @@ Equal frequencies are sorted by Unicode code point.
 
 ### Run
 
+`bash
 go run Go-Exercises-3/03-Persian-Letter-Count/main.go
+```
 ### Input
 
 سلام بر سارا و علی
@@ -124,7 +130,9 @@ Uses map[string]bool to track previously seen elements.
 
 ### Run
 
+`bash
 go run Go-Exercises-3/04-Remove-Duplicates/main.go
+```
 ### Input
 
 []string{"go", "rust", "go", "python", "rust", "go"}
@@ -141,7 +149,9 @@ Team names are sorted alphabetically before printing.
 
 ### Run
 
+`bash
 go run Go-Exercises-3/05-Team-Grouping/main.go
+```
 ### Expected Output
 
 Invalid input: broken
@@ -149,7 +159,7 @@ Team         Members
 --------------------------------
 backend      sara, ali
 devops       mina
-frontend     reza, mina
+frontend     reza, nima
 ## Exercise 06 - Palindrome
 
 Implements a Unicode-aware palindrome checker.
@@ -162,9 +172,11 @@ The comparison is case-sensitive.
 
 ### Run
 
+`bash
 go run Go-Exercises-3/06-Palindrome/main.go
+```
 ### Expected Output
-شاه هاش : true
+شاهراه : true
 کرک : true
 سلام : false
 level : true
@@ -195,7 +207,9 @@ with the original until a new allocation occurs.
 
 ### Run
 
+`bash
 go run Go-Exercises-3/07-Fix-Slice-Bug/main.go
+```
 ### Expected Output
 
 Before fixing the bug:
@@ -219,16 +233,20 @@ Result: [10 20 99]
 
 Navigate to the desired exercise directory.
 
+`bash
 go build main.go
+```
 ## Code Quality and Validation
 
 The following commands can be executed independently
 inside each exercise directory:
 
+`bash
 go fmt main.go
 go vet main.go
 go build main.go
 go test main.go
+```
 Optional static analysis:
 
 staticcheck main.go

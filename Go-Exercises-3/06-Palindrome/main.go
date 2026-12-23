@@ -19,7 +19,7 @@ func isPalindrome(s string) bool {
 }
 
 func main() {
-	words := []string{"شاه هاش", "گرگ", "سلام", "level", "go"}
+	words := []string{"سلام", "کرک", "شاهراه", "level", "go"}
 
 	for _, word := range words {
 		fmt.Println(word, ":", isPalindrome(word))

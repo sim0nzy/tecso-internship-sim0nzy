@@ -14,8 +14,8 @@ func main() {
 	}
 
 	average := sum / float64(len(grades))
-	min := slices.Min(grades)
-	max := slices.Max(grades)
+	lowest := slices.Min(grades)
+	highest := slices.Max(grades)
 	aboveAverage := []float64{}
 
 	for _, grade := range grades {
@@ -25,7 +25,7 @@ func main() {
 	}
 
 	fmt.Printf("Average: %.2f\n", average)
-	fmt.Println("Minimum:", min)
-	fmt.Println("Maximum:", max)
+	fmt.Println("Minimum:", lowest)
+	fmt.Println("Maximum:", highest)
 	fmt.Println("Above average:", aboveAverage)
 }
